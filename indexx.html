@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        /* Um estilo simples para organizar os produtos em cartões */
+        h1{
+            text-align:center;
+        }
+        #lista-produtos {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            font-family: Arial, sans-serif;
+        }
+        .produto-card {
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 15px;
+            width: 250px;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+        }
+        .produto-card img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <!-- <h1>Abrir o console para ver o resultado</h1> -->
+
+    <h1>Nossos Produtos</h1>
+    
+    <div id="lista-produtos"></div>
+
+    <script src="script3.js"></script>
+    
+</body>
+</html>

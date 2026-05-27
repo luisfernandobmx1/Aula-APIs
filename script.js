@@ -1,26 +1,3 @@
-// Could be GET or POST/PUT/PATCH/DELETE
-/*fetch('https://dummyjson.com/test')
-.then(res => res.json())
-.then(console.log);*/
-
-/*fetch('https://dummyjson.com/ip')
-.then(res => res.json())
-.then(console.log);*/
-
-
-/*const URL = 'https://dummyjson.com/products';
-
-async function chamarAPI() {
-    const resp = await fetch(URL);
-    if (resp.status === 200) {
-        const obj = await resp.json();
-        console.log(obj);
-    }
-}
-chamarAPI();*/
-
-
-/* { status: 'ok', method: 'GET' } */
 
 const URL = 'https://dummyjson.com/products';   
 
